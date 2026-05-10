@@ -1,5 +1,5 @@
-import { motion } from 'framer-motion';
-import { Mail, MapPin, Phone, Calendar } from 'lucide-react';
+import { motion } from "framer-motion";
+import { Mail, MapPin, Phone } from "lucide-react";
 
 export interface User {
   id: number;
@@ -50,7 +50,7 @@ export function UserCard({ user, onClick }: UserCardProps) {
             />
           </div>
         </div>
-        
+
         <div className="text-center mb-6">
           <h3 className="text-xl font-bold text-slate-900 dark:text-white mb-1">
             {fullName}
@@ -67,7 +67,9 @@ export function UserCard({ user, onClick }: UserCardProps) {
           </div>
           <div className="flex items-center text-slate-600 dark:text-slate-300">
             <MapPin className="w-4 h-4 mr-3 text-emerald-500" />
-            <span className="truncate">{user.location.city}, {user.location.country}</span>
+            <span className="truncate">
+              {user.location.city}, {user.location.country}
+            </span>
           </div>
           <div className="flex items-center text-slate-600 dark:text-slate-300">
             <Phone className="w-4 h-4 mr-3 text-rose-500" />
